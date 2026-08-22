@@ -2,6 +2,8 @@ name: Fetch SoundBreak Audio
 on:
   push:
     branches: [soundbreak-fetch]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 jobs:
   fetch:
